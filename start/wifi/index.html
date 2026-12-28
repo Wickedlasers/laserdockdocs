@@ -158,11 +158,11 @@
   <p class="label">Step 2 of 5</p>
   <h2 id="turning-on-your-device-h">Turning on your device</h2>
   <p class="intro">The key control prevents accidental operation, and the remote interlock is a safety shut‑off for the laser emission.</p>
-  <div class="note"><p><strong>Before the key goes to green, set the beam block</strong>, with the cube powered off and the key out (<a class="link" href="#using-your-lasercube">step 5</a>). A short press of the Mode button makes the cube project a line of text with its laser.</p></div>
+  <div class="note"><p>Attach the WiFi antenna. <strong>Before the key goes to green, set the beam block</strong>, with the cube powered off and the key out (<a class="link" href="#using-your-lasercube">step 5</a>). A short press of the Mode button makes the cube project a line of text with its laser.</p></div>
   <ol class="points">
     <li>Charge through the DC power input. The charge status LED changes from red to green.</li>
     <li>Turn on the LaserCube with the power switch. When it is powered on for the first time, it is in WiFi Server mode.</li>
-    <li>Make sure the interlock plug is fitted, then turn the key switch from red to green.</li>
+    <li>With an E‑Stop (every US cube), follow “With an E‑Stop” below, then go on with point 5. Without one, make sure the interlock plug is fitted, then turn the key switch from red to green.</li>
     <li>The two emission warning LEDs come on.</li>
     <li>Press the Mode button briefly: the cube projects its firmware version, then “WIFI SERVER” and “GWIP:192.168.1.1”. If no firmware version shows before the WIFI SERVER text, the firmware needs an update (see the manual).</li>
   </ol>
@@ -171,9 +171,9 @@
   <p>In the USA every cube comes with an E‑Stop, and the beam won’t turn on without it. Outside the USA it is optional (the DJX and STAGE bundles include one). With an E‑Stop connected, start the laser like this:</p>
   <ol class="points">
     <li>Connect the E‑Stop to the cube.</li>
-    <li>Turn the cube’s key on, and the E‑Stop’s own key if it has one.</li>
-    <li>Make sure the red button is up.</li>
-    <li>Press the green START button and let go. On a US cube the LEDs flash for about 10 seconds, then stay on; outside the USA the laser comes on straight away.</li>
+    <li>Turn the cube’s key on. If the red STOP button is pushed in, turn it clockwise until you can pull it up.</li>
+    <li>Turn the E‑Stop’s own key on, if it has one.</li>
+    <li>On a US cube, wait until the LEDs have flashed slowly twice, then press the green START button for about half a second and let go. The LEDs flash once a second, and after 10 seconds they stay on. If you press too soon, wait for two slow flashes again. Outside the USA, press START and let go: the laser comes on straight away.</li>
   </ol>
   <p class="manual-links">Go deeper: <a href="https://www.laseros.com/CUBE2-CUBE2ULTRA.manual-20241003.pdf">WiFi manual (PDF): setup guide</a></p>
 </section>
@@ -184,7 +184,7 @@
   <p class="intro">Out of the box the LaserCube is in WiFi Server mode: it makes its own WiFi network, and your phone or computer joins it.</p>
   <ol class="points">
     <li>The Status LED flashes cyan: the cube is waiting for a connection.</li>
-    <li>On your phone or computer, join the 2.4GHz WiFi network <strong>LaserCube</strong>. The password is <strong>Laser2020</strong> (case sensitive). Your device may say the network has no internet connection: choose to stay connected.</li>
+    <li>Get LaserOS first (<a class="link" href="#getting-started-with-laseros">step 4</a>): the cube’s own WiFi has no internet. Then, on your phone or computer, join the 2.4GHz WiFi network <strong>LaserCube</strong>. The password is <strong>Laser2020</strong> (case sensitive). Your device may say the network has no internet connection: choose to stay connected.</li>
     <li>Once connected, the Status LED stops flashing and stays cyan.</li>
   </ol>
   <h3>Other connection modes</h3>
@@ -209,7 +209,7 @@
   </div>
   <ol class="points">
     <li>Connect your phone or computer to the LaserCube (<a class="link" href="#connecting-your-lasercube">step 3</a>), then open LaserOS.</li>
-    <li>LaserOS finds the connected LaserCube. On a computer, the power button at the top left reads NO LASER when no cube is found; it is red when the cube is found and the laser is off, and blue when it is projecting. In the phone app the button is in the middle of the bottom bar.</li>
+    <li>LaserOS finds the connected LaserCube. On a computer, the power button at the top left reads NO LASER when no cube is found; it is red when the cube is found and the laser is off, and blue when it is projecting. In the phone app the button is in the middle of the bottom bar. <strong>NO LASER?</strong> Close LaserOS, reconnect to the cube as in step 3, then open LaserOS again. Do the same whenever the cube has been switched off and on.</li>
     <li>Don’t start the laser yet: first set the beam block, so it prevents any scanning into audience areas (<a class="link" href="#using-your-lasercube">step 5</a>).</li>
     <li>Turn the laser on and off with that power button. On a computer, pressing the Esc key also turns the laser off. If LaserOS says “Interlock is not enabled on cube”, the cube isn’t armed yet (step 2).</li>
   </ol>
@@ -224,7 +224,7 @@
   <ol class="points">
     <li>Power the unit off and take the key out.</li>
     <li>Secure the projector’s aim, then adjust the beam block.</li>
-    <li>Power the laser back on to check, and repeat until the beam block prevents any scanning into audience areas.</li>
+    <li>Switch back on. With an E‑Stop, follow “With an E‑Stop” in <a class="link" href="#turning-on-your-device">step 2</a>. Otherwise, make sure the interlock plug is fitted, then turn the key to green. Project the Square test pattern with LaserOS (<a class="link" href="#getting-started-with-laseros">step 4</a>) at low brightness: on a computer, Settings → Projector Setup → Test Pattern; in the phone app, tap the gear at the top right, then Image Setup → Pattern. It shows the whole projection area. Check where the beams go, and repeat until the beam block prevents any scanning into audience areas.</li>
     <li>Place laser warning signs in and around the venue, especially in areas the audience can reach.</li>
   </ol>
   <p>Eye exposure to laser light can cause instant injury and permanent blindness.</p>

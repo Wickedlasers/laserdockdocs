@@ -489,7 +489,8 @@ lists what each bundle has.</p>
 <ol><li><strong>Laser Aperture:</strong> Laser light is emitted from this opening.</li><li><strong>Beam Block:</strong> Prevents laser emission and also restricts the laser
 scan from going into an audience. Can be locked using the screws
 either side.</li><li><strong>Mounting Bracket:</strong> For secure installation. Tilt may be locked
-using Screws 3a</li><li><strong>WiFi Antenna Connector:</strong> to facilitate wireless connection.</li><li><strong>Status LED:</strong> For showing Connection Mode.</li><li><strong>RJ-45 Ethernet Port:</strong> For cable connection to network.</li><li><strong>Safety Key Control:</strong> Prevents accidental operation. Resetting of
+using Screws 3a. Use an M8 or M10 bolt through the middle hole for a
+truss clamp that fits your pole. You can hang the cube with the bracket on top.</li><li><strong>WiFi Antenna Connector:</strong> to facilitate wireless connection.</li><li><strong>Status LED:</strong> For showing Connection Mode.</li><li><strong>RJ-45 Ethernet Port:</strong> For cable connection to network.</li><li><strong>Safety Key Control:</strong> Prevents accidental operation. Resetting of
 the key control will be required if there is a power loss or remote
 interlock cycling.</li><li><strong>RJ45 Remote Interlock Connectors:</strong> In/Through. Provides a safety
 shut-off for terminating the laser emission via a jumper connection.
@@ -801,7 +802,8 @@ flash slowly, once every 3 seconds.</p>
 <p>6) After the second flash, the laser may be enabled by briefly pressing
 the green START button (for about half a second). The Interlock / Emission LEDs will begin
 flashing more quickly, once every second. After 10 seconds the LEDS will
-remain solidly on and the laser will be capable of emission.</p>
+remain solidly on and the laser will be capable of emission. If you press too soon,
+wait for two slow flashes again.</p>
 <img src="Pictures/web/10000001000004F3000001A243958368-1102.webp" width="551" height="182" alt="" loading="lazy" decoding="async">
 <p>NOTE: In case of an emergency and you need to stop the laser, press the
 big red button. It switches the laser, the scanners’ power and the fan off;
@@ -881,8 +883,8 @@ supported third party applications like Liberation, LaserShowGen,
 Madmapper etc. For TouchDesigner, use
 <a href="#ether-dream-control-mode">Ether Dream Control Mode</a>.</p>
 <p>In this mode all projections are streamed over LAN/WiFi directly to the
-LaserCube, so the Settings→Projection menu items will not be available
-since these are now adjusted via the LaserOS settings menu, or other
+LaserCube, so the Settings→Projection menu items, except Test Patterns, will
+not be available since these are now adjusted via the LaserOS settings menu, or other
 third party software projection settings.</p>
 <ol><li>Select Control Mode, LaserOS</li></ol>
 <blockquote><p><img src="Pictures/web/10000000000000F000000140A5F3C3F9-240.webp" width="124" height="165" alt="" loading="lazy" decoding="async"><img src="Pictures/web/10000000000000F000000140F4DB06AC-240.webp" width="124" height="165" alt="" loading="lazy" decoding="async"></p></blockquote>
@@ -1074,10 +1076,11 @@ currently supported on the LaserCube.</p>
 <h3 id="exporting-a-playlist-to-the-micro-sd-card"><span id="anchor-32"></span>Exporting a Playlist to the micro SD card<a href="#exporting-a-playlist-to-the-micro-sd-card" class="anchor" aria-hidden="true" tabindex="-1">#</a></h3>
 <p>Once you have finished adding CUEs to your new playlist, you can then
 export the entire playlist to the micro SD card.</p>
-<p>Only playlists go on the card: LaserOS leaves Timeline shows out of an
-SD card export, so a Timeline show plays only while LaserOS (on a computer,
-phone or tablet) is connected. For a show without LaserOS running, build it
-as a playlist.</p>
+<p>Only playlists go on the card: LaserOS leaves Timeline shows and
+visualizers out of an SD card export, so a Timeline show plays only while LaserOS
+(on a computer, phone or tablet) is connected. For a show without LaserOS running,
+build it as a playlist of animations, logos, texts, drawings and beams; it plays
+without music. The cube has its own visualizers in Visualizer mode.</p>
 <p>Switch the LaserCube off before you take the micro SD card out. You
 will need to insert the micro SD card provided with the LaserCube
 into a USB 3.x reader and then connect the reader to your PC/Mac.</p>
@@ -2166,7 +2169,9 @@ playing item.</p>
 <a href="#audio-settings">Audio Settings</a> have no effect. On a computer,
 LaserOS’s sound settings are under Settings → Audio:</p>
 <ul><li>Audio Input: the input LaserOS listens to, from the inputs the
-computer lists. Stub, in the same list, sends silence.</li><li>Volume, and a
+computer lists. On Windows, Loopback follows the music the computer itself
+plays. On a Mac, allow LaserOS under System Settings →
+Privacy &amp; Security → Microphone, then restart LaserOS.</li><li>Volume, and a
 meter that shows the sound level.</li><li>Sound gate: sound quieter than
 the gate counts as silence, so the content doesn’t react to it.</li><li>Blackout:
 switches the laser off whenever the sound is at or below its level. Keep it
@@ -2457,7 +2462,8 @@ under the preview on a computer and in the bottom bar on the phone:
 shuffle, repeat and the time per item (for example 3s). Click the time to
 set it in seconds or beats.</p>
 <p>To autoplay one playlist only: open the Playlists app, then View options
-(the icon at its top right) and choose Toggle All → Disable. Then click and
+(the icon at its top right). Under Toggle All, tick Disable and click Toggle; in
+the phone app, tick Disable all under Auto Play and tap Toggle. Then click and
 hold your playlist for about two seconds to switch it back on, and leave
 only Playlists ticked in the list of apps.</p>
 <h2 id="flicker-and-render-quality">Flicker and Render Quality<a href="#flicker-and-render-quality" class="anchor" aria-hidden="true" tabindex="-1">#</a></h2>
@@ -3002,8 +3008,8 @@ due to potential network packet loss.</p>
 <p>This is only important when using LaserOS control mode since this mode
 streams UDP DAC sample data at a high data rate over the wireless
 network, but for other modes like playlist/visualizer mode then this
-should have no impact on projection quality, since these modes render
-content locally from SD card rather than over the network.</p>
+should have no impact on projection quality, since the cube plays its own
+content in these modes rather than receiving it over the network.</p>
 <p>Example images of the WiFi server scan button and popup channel list
 page</p>
 <div class="row"><div class="col"><img src="Pictures/web/10000000000000F000000140A5EF5ED7_hu_5b3b6eaf58cf3897-240.webp" width="240" height="320" alt="" loading="lazy" decoding="async"></div><div class="col"><img src="Pictures/web/10000000000000F000000140761019F4_hu_66816558c0c709f6-240.webp" width="240" height="320" alt="" loading="lazy" decoding="async"></div><div class="col"><img src="Pictures/web/10000000000000F0000001407743B4A1_hu_1bac7579dfaeafb9-240.webp" width="240" height="320" alt="" loading="lazy" decoding="async"></div></div>
@@ -3012,7 +3018,8 @@ its WiFi server (WiFi Server connection mode, in any control mode except
 DMX and Laser Show) and WiFi Channel is set to Auto. It also stays greyed
 out while a scan is running.</p>
 <h3 id="wifi-client-mode"><span id="anchor-99"></span>WiFi Client Mode<a href="#wifi-client-mode" class="anchor" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>For connecting to an existing WiFi router. Performance may vary
+<p>For connecting to an existing WiFi router, on its 2.4GHz network: the cube
+can’t join a 5GHz one. Performance may vary
 depending on the quality of the router, amount of WiFi congestion and
 the amount of existing network traffic.</p>
 <p>Note: Make sure you connect the provided WiFi antenna before using any
@@ -3024,14 +3031,18 @@ wireless modes.</p>
 <p>To enter the IP address, short press with the entry box highlighted.</p>
 <p>Select the tick button to close the entry box.</p>
 <h3 id="cube-link-mode"><span id="anchor-101"></span>Cube Link Mode<a href="#cube-link-mode" class="anchor" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>Wireless Cube Link (only available when connection mode is not set to
-WiFi) is a method of synchronising playback of content across multiple
-LaserCubes. Cube Link does not require a WiFi network to be present as
+<p>Wireless Cube Link syncs laser shows across multiple LaserCubes. It works
+only in Laser Show mode, with the connection mode not set to WiFi. It doesn’t
+sync playlists or visualizers. Cube Link does not require a WiFi network to be present as
 it creates its own wireless network to communicate between master and
 slave devices within ~20-40m line-of-sight range using a low data rate
 communication protocol.</p>
 <p>Note: Make sure you connect the provided WiFi antenna before using any
 wireless modes.</p>
+<p>On every cube, first choose Settings → Connection → LAN Client or LAN Server,
+then Control Mode → Laser Show. If you changed the connection while in Laser
+Show mode, switch the cube off and on. Find Cube Link under Settings → Network.
+Before playing, make sure every cube is <a href="#the-laser-doesnt-emit">armed</a>.</p>
 <p>In order to set up a Cube Link network, it must be enabled on each LaserCube, then one cube must be set to Master, and the others as slaves. To exist on the same Cube Link Network, they must all
 share the same Link Channel and Link Pin. The Group determines what content that cube will project. For a 2 projector Laser
 show, the first projector content will be shown on all cubes set to Group 1 and the second projector content will be shown on all cubes set to Group 2.</p>
@@ -3050,6 +3061,8 @@ power: for example, a brighter cube in the middle and lower-power cubes at
 the sides.</p>
 <h4 id="cube-link-mode-customisations"><span id="anchor-102"></span>Cube Link Mode Customisations<a href="#cube-link-mode-customisations" class="anchor" aria-hidden="true" tabindex="-1">#</a></h4>
 <p>Enable, Master/Slave, Link Channel, PIN, Group</p>
+<p>The status bar in some of these pictures says LaserOS: for Cube Link, choose
+Laser Show on every cube.</p>
 <div class="row"><div class="col"><img src="Pictures/web/10000000000000F0000001408A34D6F2-240.webp" width="240" height="320" alt="" loading="lazy" decoding="async"></div><div class="col"><img src="Pictures/web/10000000000000F00000014069617B4B-240.webp" width="240" height="320" alt="" loading="lazy" decoding="async"></div><div class="col"><img src="Pictures/web/10000000000000F000000140D1E60984-240.webp" width="240" height="320" alt="" loading="lazy" decoding="async"></div><div class="col"><img src="Pictures/web/10000000000000F0000001409B4CCD0F-240.webp" width="240" height="320" alt="" loading="lazy" decoding="async"></div></div>
 <blockquote><p>To set the PIN, either use the + and – buttons to increase / decrease
 the selected digit, highlighted in blue, or short press with the PIN
@@ -3206,8 +3219,8 @@ parameters depending on the chosen effect.</p>
 </tbody></table></div>
 <p>Colour &amp; Recolour (31)</p>
 <div class="table-wrap"><table class="media"><tbody><tr><td><img src="Pictures/web/100000000000007800000078411344C4-80.webp" width="40" height="40" alt="" loading="lazy" decoding="async"></td><th scope="row">Colorize Effect</th><td>Recolours the image with a single hue that sweeps over it, cycling on a speed slider.</td></tr>
-<tr><td><img src="Pictures/web/100000000000007800000078DD1B9DDE-80.webp" width="40" height="40" alt="" loading="lazy" decoding="async"></td><th scope="row">Colour Cycle Effect</th><td>Smoothly cycles the whole image through the colour spectrum over time, with a +White exclude option.</td></tr>
-<tr><td><img src="Pictures/web/100000000000007800000078420D53F6-80.webp" width="40" height="40" alt="" loading="lazy" decoding="async"></td><th scope="row">Hue Effect</th><td>Fades every colour toward one fixed hue and saturation; intensity blends, with an optional +White exclude.</td></tr>
+<tr><td><img src="Pictures/web/100000000000007800000078DD1B9DDE-80.webp" width="40" height="40" alt="" loading="lazy" decoding="async"></td><th scope="row">Colour Cycle Effect</th><td>Smoothly cycles the whole image through the colour spectrum over time; switch on +White to recolour the white parts too.</td></tr>
+<tr><td><img src="Pictures/web/100000000000007800000078420D53F6-80.webp" width="40" height="40" alt="" loading="lazy" decoding="async"></td><th scope="row">Hue Effect</th><td>Fades every colour toward one fixed hue and saturation; intensity blends; switch on +White to recolour the white parts too.</td></tr>
 <tr><td><img src="Pictures/web/10000000000000780000007861460779-80.webp" width="40" height="40" alt="" loading="lazy" decoding="async"></td><th scope="row">Hue Shift</th><td>Rotates every colour’s hue by a set angle (an RGB rotation about the grey axis); greys and white pass through.</td></tr>
 <tr><td><img src="Pictures/web/1000000000000078000000786CDF0529-80.webp" width="40" height="40" alt="" loading="lazy" decoding="async"></td><th scope="row">Shimmer A</th><td>Wobbles the whole image’s hue sinusoidally around its original value, two wobbles per beat.</td></tr>
 <tr><td><img src="Pictures/web/10000000000000780000007836163EBE-80.webp" width="40" height="40" alt="" loading="lazy" decoding="async"></td><th scope="row">Shimmer B</th><td>The hue jumps to random offsets on strong audio events, scaled by the current level (music aware).</td></tr>
@@ -3883,8 +3896,8 @@ use the E-Stop there instead.</li><li>Put the key in and switch the cube on.</li
 jumper, the EMISSION LEDs light up and I-LOCK goes from the status
 bar.</li><li>With an E-Stop, then do the E-Stop start: red STOP button up and the
 pendant’s key to ON if it has one. On a US unit the EMISSION LEDs flash
-slowly, once every 3 seconds; after the second flash, briefly press the green
-START: the LEDs flash faster, and after 10 seconds they stay on. Outside the
+slowly, once every 3 seconds; after the second flash, press the green START
+for about half a second: the LEDs flash faster, and after 10 seconds they stay on. Outside the
 US, press the green START and let go: the LEDs light up straight away. See the
 <a href="#e-stop-setup-guide">E-Stop Setup Guide</a>.</li></ol>
 <p>After the cube has lost power (switched off, or a flat battery), or after
@@ -4000,8 +4013,11 @@ tested).</li></ul>
 <p><strong>Cause:</strong> the cube isn’t on the master’s Cube Link
 network, or is out of range.</p>
 <p><strong>Fix:</strong></p>
-<ul><li>Cube Link makes its own wireless network, but only while the cube’s
-connection mode is LAN Client or LAN Server, not a WiFi mode.</li><li>Enable it on every cube. Set one cube to Master and the others to
+<ul><li>Cube Link greyed out? On every cube, choose LAN Client or LAN Server
+under Settings → Connection, then Control Mode → Laser Show. If you changed the
+connection while in Laser Show mode, switch the cube off and on.
+Before playing, make sure every cube is <a href="#the-laser-doesnt-emit">armed</a>. Cube Link doesn’t work in a WiFi mode
+or in any other control mode.</li><li>Enable it on every cube. Set one cube to Master and the others to
 Slave, all with the same Link Channel and PIN. A slave in range of its
 master shows a purple status bar.</li><li>Connect the WiFi antenna on every cube: Cube Link needs it. The range
 is about 20–40&nbsp;m in line of sight; keep metal objects out of the way
@@ -4525,7 +4541,116 @@ the SD card.</p>
   function compact(s) { return s.replace(/[^a-z0-9]+/g, ""); }
   function reEsc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
   // Words people search for that a manual section never uses itself: searched, never shown in its snippet.
-  var WORDS = { "making-a-beam-with-ai": "chatgpt chat gpt claude gemini copilot chatbot assistant" };
+  var WORDS = {
+    "whats-in-the-box": "included contents package packaging unpack parcel received delivered missing kit",
+    "technical-specifications": "specs dimensions watts heavy kilos pounds inches guarantee wavelength datasheet charge long take",
+    "safety-guidelines-and-proper-usage": "dangerous children kids airplane plane helicopter permit licence license goggles glasses burn smudge rules",
+    "enabling-the-laser-e-stop--interlock": "arm armed arming activate ilock ready plug turn",
+    "e-stop-setup-guide": "estop panic killswitch mushroom twist blinking america american shutoff turn",
+    "hardware-installation": "mount rig rigging height audience crowd",
+    "outside-3d-models": "print printing printer printed stl drawing dimensions flightcase measurements blueprint enclosure",
+    "laseros-control-mode": "pair pairing phone iphone ipad android tablet hotspot internet password passcode default outdoors",
+    "installing-laseros-0181-or-later": "iphone ipad program application laptop computer macbook download downloads laser os",
+    "windows-platform": "notebook microsoft antivirus virus blocked smartscreen defender",
+    "creating-a-custom-playlist": "setlist sequence favourites favorites collection compilation slideshow",
+    "adding-a-custom-svg-to-the-playlist": "upload photo photograph brand artwork vectorise vectorize illustrator inkscape",
+    "exporting-a-playlist-to-the-micro-sd-card": "memory transfer standalone offline microsd save",
+    "playlist-player-ui": "autostart startup boot loop repeat unattended permanent",
+    "playback-speed-settings": "faster slower quicker slow fast slowmotion",
+    "playlist-player-web-app": "remote remotely iphone ipad android smartphone mobile website webpage url wirelessly",
+    "laser-show-control-mode": "party xmas demo preset prerecorded soundtrack concert songs",
+    "visualizer-control-mode": "party dj club techno equalizer equaliser spotify visualiser visualisers",
+    "your-playlists": "favourites favorites organise organize edit rearrange reorder sort",
+    "multi-cube-control": "multiple three four remotely smartphone",
+    "connecting-dmx-cables-to-the-lasercube-pro": "pinout lead cord converter minijack solder soldering connector",
+    "dmxart-net-channel-layout": "personality chart table dimmer intensity pan tilt zoom",
+    "picture-size": "calculator metres meters feet facade building reach coverage large screen far",
+    "image-settings-in-laseros": "resize smaller bigger shift align mirror mirrored straighten trapezoid adjust",
+    "movement": "spin spinning sway moving animate bounce slide",
+    "trace": "handwriting reveal gradually sketch pen",
+    "sound-in-laseros": "microphone mic music spotify soundcard sensitivity beat loudness",
+    "projecting-text": "write writing names message messages ticker marquee sentence lettering",
+    "clock-timer-and-countdown": "stopwatch midnight year eve watch race",
+    "importing-your-own-logo": "company brand business upload photo picture artwork jpeg illustrator canva gif gifs",
+    "svg-animations": "cartoon motion clip",
+    "cast-and-video-input": "youtube movie film stream livestream mirroring monitor obs",
+    "draw-and-simple-mapping": "sketch doodle paint house building facade contour architecture",
+    "beam-creator": "fan fans tunnel aerial sheet cone",
+    "making-a-beam-with-ai": "chatgpt claude gemini gpt artificial intelligence generate generator bot chat copilot chatbot assistant",
+    "the-laseros-timeline": "editor choreograph choreography music sequence sync synchronise synchronize compose program",
+    "song-and-layers": "mp3 aac music track audio convert spotify upload",
+    "a-show-for-several-cubes": "multiple two three four many together simultaneously synchronise synchronize hub",
+    "where-your-content-is-saved": "folder location lost disappeared stored",
+    "moving-a-playlist-to-the-phone": "transfer send sync airdrop backup laptop mobile",
+    "autoplay": "automatic automatically loop looping random continuous slideshow",
+    "safety-zones-in-laseros": "mask masking limit restrict audience crowd boundary protect",
+    "midi-controllers-in-laseros": "akai launchpad novation ableton buttons hardware launchkey size",
+    "games-and-game-controllers": "gamepad joystick playstation nintendo ps4 ps5 joypad gaming arcade",
+    "light-painting": "photography photograph photographer dslr shutter",
+    "playing-your-content-on-the-cube": "standalone offline laptop independently memory microsd transfer",
+    "writing-your-own-software": "api sdk programming programmer coding script raspberry arduino integrate integration",
+    "filming-lasers": "record recording photograph photography instagram tiktok dslr gopro camera settings video",
+    "image-setup": "brightness brighter dimmer smaller bigger upside mirrored straighten reverse",
+    "keystone-correction": "trapezium slanted skewed crooked angled tilted distorted perspective warped",
+    "colour-balance": "color colors white tint pinkish calibrate calibration shade",
+    "safety-zone": "mask masking limit restrict boundary neighbours neighbors block",
+    "lan-server-mode": "ethernet cable computer pc windows cord stable macbook plug wired",
+    "wifi-server-mode": "hotspot phone join",
+    "wifi-server-mode-customisations": "rename passcode passphrase credentials secure security private",
+    "wifi-client-mode": "home house internet join wlan broadband mesh",
+    "cube-link-mode": "synchronise synchronize pair pairing together",
+    "midi-mapping-using-an-apc40-mk-ii-or-apc-mini-mk-ii": "akai novation assign buttons knobs pads faders knob set",
+    "menu-language-settings": "german french spanish italian portuguese dutch polish czech hungarian romanian turkish translate translation",
+    "built-in-effects": "fx filter filters spin psychedelic rainbow animate",
+    "lasercube-web-admin-page": "login signin username website portal dashboard",
+    "firmware-update": "upgrade upgrading install newest software",
+    "factory-reset-procedure": "restore erase wipe clear original",
+    "charger": "adaptor psu brick replacement supply lost cord mains charging",
+    "battery": "recharge recharging dead dying worn swap lasts cordless",
+    "expander": "larger widen wideangle spread magnify enlarge",
+    "optics-kit": "borealis northern liquid prism grating gobo psychedelic",
+    "hologram-net": "scrim gauze tulle holographic mesh fabric curtain screen washing",
+    "carbon-tripod": "stand legs holder mount mounting pole",
+    "rain-cover": "waterproof weatherproof water wet outdoor outdoors weather snow garden festival",
+    "nano-fogger-haze-and-fog": "smoke smoky mist vapour vapor hazer juice atmosphere",
+    "sd-card-information": "memory microsd storage corrupted corrupt replacement buy backup",
+    "the-laser-doesnt-emit": "nothing blank black dark dead broken output arming ilock turn turning working fire coming comes front light firing",
+    "laseros-shows-no-laser-or-an-interlock-message": "error warning popup notification arm arming ilock",
+    "is-it-the-cube-or-the-app": "broken faulty defective diagnose diagnosis hardware software damaged",
+    "lost-the-key": "replacement missing misplaced broken snapped locksmith find keys",
+    "laseros-doesnt-find-the-cube": "detect detected discover invisible offline disconnected pair unreachable internet home iphone android macbook laptop connect connecting connection",
+    "laseros-finds-only-some-of-the-cubes": "second third multiple both detect detected",
+    "drop-outs-or-a-yellow-or-red-wifi-symbol": "disconnects disconnecting lag lagging laggy interrupted glitch glitchy freezes freezing choppy unstable buffering cutting cuts keeps losing",
+    "a-cube-doesnt-follow-cube-link": "sync synced synchronise synchronize unsynced pair second",
+    "no-response-to-dmx-or-artnet": "unresponsive ignores signal console blackout dead lighting",
+    "everything-is-in-one-colour": "red green blue white monochrome missing wrong only showing shows",
+    "colours-jump-instead-of-fading": "gradient gradients smooth stepping abrupt colors rainbow blend",
+    "flicker-rounded-corners-or-a-wobbly-logo": "flickering shaky shaking unstable jittery blinking blurry distorted jagged wavy fuzzy",
+    "the-picture-is-in-the-wrong-place": "crooked slanted tilted skewed offset shifted centre center reversed backwards inverted",
+    "the-picture-moved-after-fitting-the-expander": "shifted misaligned realign offset fisheye wideangle distorted",
+    "beams-are-hard-to-see-or-washed-out": "dim weak faint invisible smoke daylight sunlight outdoors dull pale",
+    "no-sound-or-sound-out-of-step": "silent silence mute muted music lag late latency quiet sync speaker speakers hear",
+    "the-visualizer-doesnt-react-to-music": "beat spotify respond sensitivity static frozen listening",
+    "the-midi-controller-does-nothing": "akai novation keyboard detected recognised recognized unresponsive buttons knobs",
+    "effects-dont-work-or-change-the-picture": "fx filter filters spinning weird strange distorted rainbow",
+    "the-cube-switched-itself-off": "crash crashed dies died dead shutdown suddenly boot reboots summer",
+    "the-battery-gauge-looks-wrong": "percent percentage empty indicator inaccurate stuck level drains",
+    "the-cube-smells-or-smokes": "burning burnt fire odor odour electrical smoking",
+    "shows-or-playlists-are-missing": "empty gone disappeared deleted vanished erased songs",
+    "laseros-cant-export-to-the-sd-card": "save saving copy transfer error failed fails memory greyed",
+    "checking-and-updating-the-firmware": "upgrade upgrading outdated newest installed",
+    "web-app-images-missing-after-an-update": "thumbnails icons pictures black empty loading",
+    "nothing-else-helps": "repair rma return broken defective contact service ticket frozen",
+    "lasercube-parts-diagram": "panic hang hanging truss clamp mounting bracket ceiling",
+    "the-laser-button": "turn turning switch stop",
+    "hue-effect": "change color colors tint",
+    "colour-cycle-effect": "change color colors every",
+    "mono-color": "change colour color",
+    "laser-show-software": "quickshow",
+    "audio-output-delay": "lag lags lagging behind late sync",
+    "tempo-settings": "match song music speed",
+    "audio-input-selection": "aux"
+  };
   var STOP = {};
   // "lasercube", "laser" and "cube" are in almost every section, so they only add noise.
   "a an and are can cannot cant cube do does doesnt dont for from how i in is isnt it its laser lasercube me my not of on or the to what when where which why with wont you your".split(" ").forEach(function (w) { STOP[w] = 1; });
