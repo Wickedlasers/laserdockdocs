@@ -168,7 +168,7 @@
   <p class="done-flag" hidden><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Completed</p>
   <p class="label">Lesson 1 of 8</p>
   <h2 id="l1-h">Choose a connection</h2>
-  <p class="intro">The cube needs a network connection when something streams to it or controls it over the network: LaserOS and other show software, an Art‑Net desk, or the web apps in your browser. In Playlist, Visualizer and Laser Show mode it plays from its SD card, and a DMX desk has its own cable.</p>
+  <p class="intro">The cube needs a network connection when something streams to it or controls it over the network: LaserOS and other show software, an Art‑Net desk, or the web apps in your browser. In Playlist and Laser Show mode it plays from its SD card, in Visualizer mode it plays its own visualizers, and a DMX desk has its own cable.</p>
 
   <div class="video" data-yt="hFmpDOsEG_k" data-to="147" data-title="LaserCube Beginners guide pt. 4: Connection modes">
     <button type="button" aria-label="Play video: connection modes, the cube’s own WiFi with a phone"><span class="play"><svg><use href="#i-play"/></svg></span></button>
@@ -211,7 +211,7 @@
         <label class="opt"><input type="radio" name="l1q1" value="b"><span>No, it plays from the SD card</span></label>
         <label class="opt"><input type="radio" name="l1q1" value="c"><span>Yes, a LAN Client cable to a router</span></label>
       </div>
-      <p class="why" hidden>Playlist, Visualizer and Laser Show mode play from the SD card. You only need a connection to stream to the cube or control it over the network.</p>
+      <p class="why" hidden>Playlist and Laser Show mode play from the SD card; in Visualizer mode the cube plays its own visualizers. You only need a connection to stream to the cube or control it over the network.</p>
       <p class="feedback" aria-live="polite"></p>
     </fieldset>
     <fieldset class="check" data-answer="c">
@@ -254,7 +254,7 @@
     <li>On your phone or computer, join the cube’s network. By default it’s called <strong>LaserCube</strong> and the password is <strong>Laser2020</strong>.</li>
     <li>Its settings are under <strong>Settings → Network → WiFi Server</strong>: network name (SSID), password, channel, bandwidth, IP address and net mask.</li>
     <li>Leave the channel on <strong>Auto</strong>: each time the cube is switched on, it then looks for the quietest WiFi channel.</li>
-    <li>The <strong>WiFi Scan</strong> button on that page shows how busy each 2.4GHz channel is, and picks the quietest one when the scan ends. It only works in WiFi Server mode; in other modes it’s greyed out.</li>
+    <li>The <strong>WiFi Scan</strong> button on that page shows how busy each 2.4GHz channel is, and picks the quietest one when the scan ends. It only works in WiFi Server mode with the channel on Auto; otherwise it’s greyed out.</li>
     <li>A list that’s mostly red means too many other 2.4GHz devices are around, as in some apartment buildings. Then consider a cable instead, with the USB‑C to Ethernet adapter (lesson 3). Outdoors, WiFi should be fine.</li>
   </ul>
   <div class="two shots">
@@ -292,7 +292,7 @@
   <h3>When WiFi quality matters</h3>
   <ul class="points">
     <li>Mostly in LaserOS mode: it streams the laser data over the network at a high rate, so a congested network shows as break‑ups in the projection.</li>
-    <li>Playlist and Visualizer mode draw their content from the SD card, so WiFi quality shouldn’t affect their projection.</li>
+    <li>Playlist mode draws its content from the SD card and in Visualizer mode the cube plays its own visualizers, so WiFi quality shouldn’t affect their projection.</li>
   </ul>
 
   <div class="practice">
@@ -314,7 +314,7 @@
         <label class="opt"><input type="radio" name="l2q2" value="b"><span>The cube isn’t in WiFi Server mode</span></label>
         <label class="opt"><input type="radio" name="l2q2" value="c"><span>The scan has already found the best channel</span></label>
       </div>
-      <p class="why" hidden>WiFi Scan only works in WiFi Server mode. In the other connection modes it’s greyed out.</p>
+      <p class="why" hidden>WiFi Scan only works in WiFi Server mode, with the channel on Auto. Otherwise it’s greyed out.</p>
       <p class="feedback" aria-live="polite"></p>
     </fieldset>
     <fieldset class="check" data-answer="c">
@@ -639,7 +639,7 @@
     <li><strong>A direct cable, LAN Server:</strong> the cube gives the computer its address, so leave the computer’s network adapter on automatic (lesson 3).</li>
     <li><strong>A direct cable, LAN Client:</strong> follow lesson 3’s steps: the computer’s WiFi off and LaserOS closed, the cube’s 169.254 address showing before you start LaserOS, and the computer’s network adapter on automatic too.</li>
     <li><strong>Older WiFi cubes on the same network:</strong> backward compatibility is on, with LaserOS 0.17.7 or later (lesson 4).</li>
-    <li><strong>LaserOS itself:</strong> the manual’s set‑up is for LaserOS 0.18.1 or later, from <a class="link" href="https://www.laseros.com/">laseros.com</a>.</li>
+    <li><strong>LaserOS itself:</strong> the manual’s set‑up is for LaserOS 0.18.1 or later, from <a class="link" href="https://www.laseros.com/downloads/#apps-h">laseros.com/downloads</a>.</li>
     <li><strong>The order:</strong> connect your phone or computer to the cube first, then open LaserOS. If LaserOS was already open, quit it completely and open it again.</li>
   </ul>
 
@@ -659,7 +659,7 @@
     <li>In WiFi Server mode, run WiFi Scan (lesson 2). If most channels are red, the area is congested.</li>
     <li>Move away from the congestion, or better, use a cable: LAN Server to one device (with the USB‑C to Ethernet adapter if it has no network port), or LAN Client to a router or switch for several cubes (lesson 3).</li>
     <li>DAC Empty Events also climb when the interlock is disabled or a test pattern is chosen, not only when data is lost.</li>
-    <li>Breaking up in Playlist, Visualizer or Laser Show mode shouldn’t be a WiFi problem: those play from the SD card. The manual warns that cheaper cards can fail to stream the laser shows, and names the Lexar A2 Silver Plus 64GB as the card it tested (<a class="link" href="../control-modes/#lesson-2">Control modes, lesson 2</a>).</li>
+    <li>Breaking up in Playlist, Visualizer or Laser Show mode shouldn’t be a WiFi problem: playlists and laser shows play from the SD card, and the cube plays its own visualizers. The manual warns that cheaper cards can fail to stream the laser shows, and names the Lexar A2 Silver Plus 64GB as the card it tested (<a class="link" href="../control-modes/#lesson-2">Control modes, lesson 2</a>).</li>
   </ul>
 
   <div class="video" data-yt="oGT2Pm7dwJY" data-from="86" data-to="160" data-title="5 common mistakes Laserists may face with - part I">
@@ -737,7 +737,7 @@
     <li>Download the latest card contents from <a class="link" href="https://github.com/Wickedlasers/mk2SDContent" target="_blank" rel="noopener">GitHub</a> and unzip them.</li>
     <li>Switch the cube off before you take the card out (<a class="link" href="../control-modes/#lesson-2">Control modes, lesson 2</a>).</li>
     <li>If the card already has a Lasercube folder, rename it, so you keep your own playlists and MIDI mappings: deleting it also deletes them. Then copy the new “Lasercube” folder to the root of the card.</li>
-    <li>Copy your own files from the renamed folder into the same places in the new Lasercube folder: each of your playlists from its Playlists folder (the playlist’s .ldpl file and its folder of the same name; the cube lists a playlist only when both are there), and your MIDI mapping files from its settings folder.</li>
+    <li>Copy your own files from the renamed folder into the same places in the new Lasercube folder: each of your playlists from its Playlists folder, and your MIDI mapping files from its settings folder. A playlist from LaserOS is a .ldpl file and a folder of the same name: copy both, or the cube doesn’t list it. A visualizer playlist you made or changed is one .vzpl file.</li>
     <li>With the cube still off, put the card back in and switch the cube on.</li>
     <li>When it asks whether to update, choose <strong>Ok</strong>. Don’t switch the cube off while it updates: in our video it takes one to two minutes, until it shows that the firmware has been updated.</li>
   </ol>
@@ -803,7 +803,7 @@
         <label class="opt"><input type="radio" name="l7q2" value="b"><span>Format the card first, then copy the new folder onto it</span></label>
         <label class="opt"><input type="radio" name="l7q2" value="c"><span>Rename it, copy the new one, then copy your playlists in</span></label>
       </div>
-      <p class="why" hidden>Rename the old folder: deleting it, or formatting the card, also deletes your own playlists and MIDI mappings. After copying the new Lasercube folder, copy each playlist’s .ldpl file and folder, and your MIDI mapping files, from the renamed folder into the new one.</p>
+      <p class="why" hidden>Rename the old folder: deleting it, or formatting the card, also deletes your own playlists and MIDI mappings. After copying the new Lasercube folder, copy each LaserOS playlist’s .ldpl file and folder, each visualizer playlist’s .vzpl file, and your MIDI mapping files, from the renamed folder into the new one.</p>
       <p class="feedback" aria-live="polite"></p>
     </fieldset>
     <fieldset class="check" data-answer="a">
@@ -960,7 +960,7 @@
       <label class="opt"><input type="radio" value="a"><span>Playlist</span></label>
       <label class="opt"><input type="radio" value="b"><span>LaserOS</span></label>
       <label class="opt"><input type="radio" value="c"><span>Visualizer</span></label></div>
-      <p class="why" hidden>LaserOS mode streams the laser data over the network at a high rate. Playlist and Visualizer play from the SD card.</p><p class="feedback"></p></fieldset>
+      <p class="why" hidden>LaserOS mode streams the laser data over the network at a high rate. Playlists play from the SD card, and the cube plays its own visualizers.</p><p class="feedback"></p></fieldset>
     <fieldset class="check" data-answer="c" data-group="wifi" data-lesson="2"><legend><span class="qn"></span>What do you do before using any wireless mode?</legend><div class="opts">
       <label class="opt"><input type="radio" value="a"><span>Turn on backward compatibility</span></label>
       <label class="opt"><input type="radio" value="b"><span>Reset the PKT Loss counter</span></label>

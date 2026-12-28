@@ -175,11 +175,11 @@
   <h2 id="l1-h">How a laser draws, and a first shape</h2>
   <p class="intro">A laser projector is not a pixel projector. It draws with a single point of light that moves very fast, and your eye blends its path into a shape. So laser content in TouchDesigner is made of lines and points: SOPs, not images.</p>
 
-  <div class="video" data-yt="gWgriN8vNZg" data-from="35" data-to="107" data-title="First steps with LaserCube and TouchDesigner - Motus Art walkthrough">
+  <div class="video" data-yt="gWgriN8vNZg" data-from="35" data-to="110" data-title="First steps with LaserCube and TouchDesigner - Motus Art walkthrough">
     <button type="button" aria-label="Play video: first steps with LaserCube and TouchDesigner, a first test shape"><span class="play"><svg><use href="#i-play"/></svg></span></button>
     <img src="../../images/academy/touchdesigner/l1-clip1.webp" alt="" width="1280" height="720" loading="lazy">
   </div>
-  <p class="video-meta"><span>First steps with LaserCube and TouchDesigner: a first test shape (0:35 to 1:47)</span><a href="https://www.youtube.com/watch?v=gWgriN8vNZg&amp;t=35s" target="_blank" rel="noopener">Watch on YouTube, from 0:35</a></p>
+  <p class="video-meta"><span>First steps with LaserCube and TouchDesigner: a first test shape (0:35 to 1:50)</span><a href="https://www.youtube.com/watch?v=gWgriN8vNZg&amp;t=35s" target="_blank" rel="noopener">Watch on YouTube, from 0:35</a></p>
 
   <h3>One point at a time</h3>
   <ul class="points">
@@ -648,13 +648,13 @@
   <p class="video-meta"><span>Interactive laser art: the mouse position (1:17 to 1:47)</span><a href="https://www.youtube.com/watch?v=AmTNx1gKu_E&amp;t=77s" target="_blank" rel="noopener">Watch on YouTube, from 1:17</a></p>
   <ol class="points">
     <li>Add a <strong>Mouse In</strong> CHOP: Output Coordinates Normalized Aspect, Position X tx, Position Y ty, and type click into <strong>Left Button</strong>. Connect it to a Null CHOP.</li>
-    <li>Drag tx and ty from the Null onto the Circle SOP’s <strong>Center</strong>. The circle now follows the mouse.</li>
+    <li>On the Null, click the <strong>+</strong> at its bottom right. Then drag tx and ty from it onto the Circle SOP’s <strong>Center</strong>. The circle now follows the mouse.</li>
   </ol>
-  <div class="video" data-yt="AmTNx1gKu_E" data-from="115" data-to="201" data-title="LaserCube and TouchDesigner - creating interactive laser art with Motus Art">
+  <div class="video" data-yt="AmTNx1gKu_E" data-from="113" data-to="201" data-title="LaserCube and TouchDesigner - creating interactive laser art with Motus Art">
     <button type="button" aria-label="Play video: interactive laser art, a click that grows the circle"><span class="play"><svg><use href="#i-play"/></svg></span></button>
     <img src="../../images/academy/touchdesigner/l5-clip2.webp" alt="" width="1280" height="720" loading="lazy">
   </div>
-  <p class="video-meta"><span>Interactive laser art: a click that grows the circle (1:55 to 3:21)</span><a href="https://www.youtube.com/watch?v=AmTNx1gKu_E&amp;t=115s" target="_blank" rel="noopener">Watch on YouTube, from 1:55</a></p>
+  <p class="video-meta"><span>Interactive laser art: a click that grows the circle (1:53 to 3:21)</span><a href="https://www.youtube.com/watch?v=AmTNx1gKu_E&amp;t=113s" target="_blank" rel="noopener">Watch on YouTube, from 1:53</a></p>
   <ol class="points" start="3">
     <li>From the Mouse In, add a <strong>Select</strong> CHOP with Channel Names click, then a <strong>Math</strong> CHOP: on its Range page, From Range 0 1 and To Range 0.2 1. Drag its click channel onto the circle’s <strong>Radius</strong>. A click now makes the circle bigger.</li>
     <li>Put a <strong>Lag</strong> CHOP between the Select and the Math (Lag 0.2 and 0.2 seconds in the video). The jump becomes a smooth grow.</li>
