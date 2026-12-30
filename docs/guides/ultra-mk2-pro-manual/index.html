@@ -4710,10 +4710,12 @@ the SD card.</p>
 
   function searchSections(q, ts) {
     var nq = norm(q).trim(), cs = compile(ts), every = [], some = [];
+    // "cube not connecting" and "cube not found" also look for "connect" and "find" in the titles; every other search stays as typed.
+    var alt = ts.map(function (t) { var w = t === "connecting" && /(^| )(not|isnt|trouble) connecting/.test(nq) ? "connect" : t === "found" && ts.length === 1 ? "find" : ""; return w && compile([w])[0]; });
     index.forEach(function (e) {
       var score = 0, matched = 0;
       for (var i = 0; i < ts.length; i++) {
-        var s = titleScore(e.t, e.tc, cs[i]);
+        var s = titleScore(e.t, e.tc, cs[i]) || (alt[i] ? titleScore(e.t, e.tc, alt[i]) : 0);
         var hits = e.x.split(ts[i]).length - 1;
         if (!hits && ts[i].length > 3 && e.xc.indexOf(ts[i]) > -1) hits = 1;
         if (hits) s += 2 + Math.min(hits, 6);
