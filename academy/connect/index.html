@@ -254,7 +254,7 @@
     <li>On your phone or computer, join the cube’s network. By default it’s called <strong>LaserCube</strong> and the password is <strong>Laser2020</strong>.</li>
     <li>Its settings are under <strong>Settings → Network → WiFi Server</strong>: network name (SSID), password, channel, bandwidth, IP address and net mask.</li>
     <li>Leave the channel on <strong>Auto</strong>: each time the cube is switched on, it then looks for the quietest WiFi channel.</li>
-    <li>The <strong>WiFi Scan</strong> button on that page shows how busy each 2.4GHz channel is, and picks the quietest one when the scan ends. It only works in WiFi Server mode with the channel on Auto; otherwise it’s greyed out.</li>
+    <li>The <strong>WiFi Scan</strong> button on that page shows how busy each 2.4GHz channel is, and picks the quietest one when the scan ends. It needs WiFi Server mode with the channel on Auto. It’s also greyed out in the DMX and Laser Show control modes, and while a scan is running.</li>
     <li>A list that’s mostly red means too many other 2.4GHz devices are around, as in some apartment buildings. Then consider a cable instead, with the USB‑C to Ethernet adapter (lesson 3). Outdoors, WiFi should be fine.</li>
   </ul>
   <div class="two shots">
@@ -314,7 +314,7 @@
         <label class="opt"><input type="radio" name="l2q2" value="b"><span>The cube isn’t in WiFi Server mode</span></label>
         <label class="opt"><input type="radio" name="l2q2" value="c"><span>The scan has already found the best channel</span></label>
       </div>
-      <p class="why" hidden>WiFi Scan only works in WiFi Server mode, with the channel on Auto. Otherwise it’s greyed out.</p>
+      <p class="why" hidden>WiFi Scan needs WiFi Server mode with the channel on Auto. It’s also greyed out in the DMX and Laser Show control modes, and while a scan is running.</p>
       <p class="feedback" aria-live="polite"></p>
     </fieldset>
     <fieldset class="check" data-answer="c">
